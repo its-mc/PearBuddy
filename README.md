@@ -14,6 +14,13 @@ A Telegram and Discord bot that allows users to execute pair trades and view pos
 - A Telegram Bot Token (from [@BotFather](https://t.me/BotFather))
 - An Ethereum Private Key (funded on Hyperliquid).
 
+## How to run
+- navigate to v1 `cd v1`
+- add env variables 
+- run `npm install`
+-run `npm start`
+
+
 ### 💰 Funding Your Wallet (Mainnet)
 The bot connects to the Pear Protocol **Mainnet**.
 1.  Bridge **USDC** to **Arbitrum One**.
