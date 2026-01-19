@@ -1,0 +1,31 @@
+{
+  "name": "pear-trading-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for executing pair trades on Pear Protocol",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "web": "cd web && npx serve -p 5173"
+  },
+  "dependencies": {
+    "@nktkas/hyperliquid": "^0.30.2",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.8.0",
+    "express": "^5.2.1",
+    "telegraf": "^4.15.0",
+    "viem": "^2.44.4"
+  },
+  "keywords": [
+    "pear-protocol",
+    "trading-bot",
+    "telegram",
+    "defi"
+  ],
+  "author": "",
+  "license": "ISC"
+}
